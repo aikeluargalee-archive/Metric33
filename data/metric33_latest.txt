@@ -1,35 +1,35 @@
-BTC spot · 2026-11-30 01:04:36Z · Metric33 standalone live snapshot
+BTC spot · 2026-11-30 11:00:05Z · Metric33 standalone live snapshot
 
- 1  price, 3 venues  Binance 60102.0 · Coinbase 60025.4 · OKX 60101.3
+ 1  price, 3 venues  Binance 59700.0 · Coinbase 59614.2 · OKX 59700.3
  2  closed 1D close  60013.02
- 3  bands containing price  59647-60653 (conf 21)
- 4  next levels  below 58535-59334 (conf 20) · above 60891-61732 (conf 24)
- 5  ATR 1D/4H/1H  2874 · 998 · 523
+ 3  bands containing price  59647-60623 (conf 21)
+ 4  next levels  below 58535-59334 (conf 21) · above 60624-61511 (conf 27)
+ 5  ATR 1D/4H/1H  2874 · 1009 · 503
  6  ATR 1D percentile  93.4th of 120d · 4.79% of price
  7  volume profile 30d  POCs 60125 / 64904
  8  VWAP 30d  66312
- 9  sweeps  resistance sweep 59,647-60,654
+ 9  sweeps  resistance sweep 59,647-60,623
 10  1D vs SMA200  71668 (-16.26%)
 11  price vs SMA30  68086 (-11.86%)  (proxy for short-term slope)
-12  4H structure  DOWNTREND (EMA50 falling, pivots expanding)
+12  4H structure  DOWNTREND (LH/LL)
 13  4H BOS  down false · up false
-14  ADX 1D / 4H  49.8 / 18.0
-15  RSI 14  1D 29.3 · 4H 50.0
-16  volume  last closed 1D $1.09B vs 9d SMA $1.52B (72%) · today-so-far $0.04B (partial)
+14  ADX 1D / 4H  49.8 / 17.6
+15  RSI 14  1D 29.3 · 4H 46.9
+16  volume  last closed 1D $1.09B vs 9d SMA $1.52B (72%) · today-so-far $0.42B (partial)
 17  funding 8h, Binance  UNAVAILABLE
-18  funding, market avg  +0.0074% (24h ago +0.0034%)
+18  funding, market avg  +0.0044% (24h ago +0.0006%)
 19  funding per venue  2 venues · lowest Deribit · highest OKX
 20  OI Binance  UNAVAILABLE
-21  OI BTC venues / all perps  BTC 1-venue $1.9B · all-crypto perps $271.1B (+7.56% 24h, CMC)
-22  liquidations 24h  $363.2M (longs $185.5M / 51% · shorts $177.7M · 24h +170.2%)
-23  liq key levels  24H max pain above 60664 · below 59708 · 1W magnet 59697 · 1M 54960 · 26.2% above
+21  OI BTC venues / all perps  BTC 1-venue $1.9B · all-crypto perps $271.2B (+7.59% 24h, CMC)
+22  liquidations 24h  $312.9M (longs $110.0M / 35% · shorts $202.8M · 24h +78.0%)
+23  liq key levels  24H max pain above 60295 · below 58685 · 1W magnet 60327 · 1M 60279 · 46.3% above
 24  CVD 30d  spot -3646 (BINANCE) · futures -41858 BTC (OKX fallback)
 25  ETF netflow  1D $-389M · 5D $-1645M · 20D $-5107M
-26  Coinbase premium  $-76.64 (-12.75 bps)
-27  top traders  L/S 2.15 (68.3% long, accounts) (OKX fallback)
+26  Coinbase premium  $-85.85 (-14.38 bps)
+27  top traders  L/S 2.17 (68.4% long, accounts) (OKX fallback)
 28  realised vol 30d  46.02% · 75.1th pct of 1y
-29  implied vol DVOL  53.90% (98.8th pct of 240d)
-30  variance premium  +7.88 vol points
-31  last closed 4H bar  23:59Z  O 60460 H 60548 L 58764 C 60013 · vol 4720 BTC
+29  implied vol DVOL  52.71% (97.9th pct of 240d)
+30  variance premium  +6.69 vol points
+31  last closed 4H bar  07:59Z  O 60438 H 60639 L 59504 C 59702 · vol 1889 BTC
 32  taker buy ratio  50.19% of last closed 1D (net +69 BTC, BINANCE SPOT)
-33  4H OI change  -12 BTC (-0.04%) · 24h -1355 BTC (OKX fallback)
+33  4H OI change  +122 BTC (+0.38%) · 24h -948 BTC (OKX fallback)
