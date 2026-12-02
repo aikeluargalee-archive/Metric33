@@ -1,87 +1,87 @@
 {
-  "generated_at_utc": "2026-12-01T15:50:44Z",
-  "header": "BTC spot \u00b7 2026-12-01 15:50:44Z \u00b7 Metric33 standalone live snapshot",
+  "generated_at_utc": "2026-12-02T13:33:48Z",
+  "header": "BTC spot \u00b7 2026-12-02 13:33:48Z \u00b7 Metric33 standalone live snapshot",
   "rows": [
-    " 1  price, 3 venues  Binance 60826.6 \u00b7 Coinbase 60768.4 \u00b7 OKX 60832.4",
-    " 2  closed 1D close  59612.76",
-    " 3  bands containing price  60624-61511 (conf 29)",
-    " 4  next levels  below 59648-60623 (conf 24) \u00b7 above 61512-62430 (conf 29)",
-    " 5  ATR 1D/4H/1H  2867 \u00b7 1070 \u00b7 530",
-    " 6  ATR 1D percentile  92.6th of 120d \u00b7 4.81% of price",
+    " 1  price, 3 venues  Binance 59970.0 \u00b7 Coinbase 59886.7 \u00b7 OKX 59966.4",
+    " 2  closed 1D close  59696.32",
+    " 3  bands containing price  59270-60047 (conf 26)",
+    " 4  next levels  below 58444-59269 (conf 23) \u00b7 above 60048-60866 (conf 25)",
+    " 5  ATR 1D/4H/1H  2822 \u00b7 1018 \u00b7 445",
+    " 6  ATR 1D percentile  91.7th of 120d \u00b7 4.73% of price",
     " 7  volume profile 30d  POCs 60125 / 64904",
-    " 8  VWAP 30d  65947",
-    " 9  sweeps  support sweep 59,649-60,623",
-    "10  1D vs SMA200  71561 (-16.70%)",
-    "11  price vs SMA30  67487 (-11.67%)  (proxy for short-term slope)",
-    "12  4H structure  DOWNTREND (LH/LL) \u2014 first crack up",
-    "13  4H BOS  down false \u00b7 up true",
-    "14  ADX 1D / 4H  49.6 / 17.6",
-    "15  RSI 14  1D 29.4 \u00b7 4H 59.4",
-    "16  volume  last closed 1D $1.35B vs 9d SMA $1.38B (97%) \u00b7 today-so-far $1.07B (partial)",
+    " 8  VWAP 30d  65611",
+    " 9  sweeps  support sweep 58,444-59,270",
+    "10  1D vs SMA200  71464 (-16.47%)",
+    "11  price vs SMA30  66865 (-10.72%)  (proxy for short-term slope)",
+    "12  4H structure  DOWNTREND (EMA50 falling, pivots expanding)",
+    "13  4H BOS  down false \u00b7 up false",
+    "14  ADX 1D / 4H  48.9 / 14.6",
+    "15  RSI 14  1D 29.5 \u00b7 4H 49.7",
+    "16  volume  last closed 1D $1.42B vs 9d SMA $1.22B (116%) \u00b7 today-so-far $0.58B (partial)",
     "17  funding 8h, Binance  UNAVAILABLE",
-    "18  funding, market avg  +0.0073% (24h ago +0.0044%)",
+    "18  funding, market avg  +0.0061% (24h ago +0.0060%)",
     "19  funding per venue  2 venues \u00b7 lowest Deribit \u00b7 highest OKX",
     "20  OI Binance  UNAVAILABLE",
-    "21  OI BTC venues / all perps  BTC 1-venue $2.1B \u00b7 all-crypto perps $298.3B (+6.34% 24h, CMC)",
-    "22  liquidations 24h  $344.3M (longs $109.5M / 32% \u00b7 shorts $234.8M \u00b7 24h +10.2%)",
-    "23  liq key levels  24H max pain above 62256 \u00b7 below 60231 \u00b7 1W magnet 63420 \u00b7 1M 54960 \u00b7 39.2% above",
-    "24  CVD 30d  spot -4945 (BINANCE) \u00b7 futures -42959 BTC (OKX fallback)",
-    "25  ETF netflow  1D $-424M \u00b7 5D $-1499M \u00b7 20D $-5132M",
-    "26  Coinbase premium  $-58.20 (-9.57 bps)",
-    "27  top traders  L/S 1.55 (60.8% long, accounts) (OKX fallback)",
-    "28  realised vol 30d  45.85% \u00b7 74.5th pct of 1y",
-    "29  implied vol DVOL  48.32% (93.8th pct of 240d)",
-    "30  variance premium  +2.47 vol points",
-    "31  last closed 4H bar  11:59Z  O 60698 H 61500 L 60573 C 61223 \u00b7 vol 3709 BTC",
-    "32  taker buy ratio  50.33% of last closed 1D (net +151 BTC, BINANCE SPOT)",
-    "33  4H OI change  -717 BTC (-2.06%) \u00b7 24h +1063 BTC (OKX fallback)"
+    "21  OI BTC venues / all perps  BTC 1-venue $2.0B \u00b7 all-crypto perps $277.2B (-3.36% 24h, CMC)",
+    "22  liquidations 24h  $238.4M (longs $134.9M / 57% \u00b7 shorts $103.5M \u00b7 24h -32.9%)",
+    "23  liq key levels  24H max pain above 60308 \u00b7 below 59063 \u00b7 1W magnet 63420 \u00b7 1M 54960 \u00b7 48.1% above",
+    "24  CVD 30d  spot -2424 (BINANCE) \u00b7 futures -39880 BTC (OKX fallback)",
+    "25  ETF netflow  1D $-320M \u00b7 5D $-1584M \u00b7 20D $-5332M",
+    "26  Coinbase premium  $-83.27 (-13.89 bps)",
+    "27  top traders  L/S 1.94 (66.0% long, accounts) (OKX fallback)",
+    "28  realised vol 30d  45.50% \u00b7 74.0th pct of 1y",
+    "29  implied vol DVOL  47.57% (92.5th pct of 240d)",
+    "30  variance premium  +2.07 vol points",
+    "31  last closed 4H bar  11:59Z  O 60190 H 60751 L 59586 C 60026 \u00b7 vol 2928 BTC",
+    "32  taker buy ratio  55.93% of last closed 1D (net +2777 BTC, BINANCE SPOT)",
+    "33  4H OI change  +47 BTC (+0.14%) \u00b7 24h -254 BTC (OKX fallback)"
   ],
   "metrics": {
     "price": {
-      "binance": 60826.61,
-      "coinbase": 60768.41,
-      "okx": 60832.4
+      "binance": 59970.01,
+      "coinbase": 59886.74,
+      "okx": 59966.4
     },
-    "close_1d": 59612.76,
+    "close_1d": 59696.32,
     "atr": {
-      "1d": 2867.934812365475,
-      "4h": 1070.8091453298887,
-      "1h": 530.8198129838412,
-      "1d_percentile_120d": 92.6
+      "1d": 2822.6066110608617,
+      "4h": 1018.7278373581876,
+      "1h": 445.38181350032704,
+      "1d_percentile_120d": 91.7
     },
     "pocs_30d": [
       60125.99,
       64904.75
     ],
-    "vwap_30d": 65947.27068481909,
-    "sweeps": "support sweep 59,649-60,623",
-    "sma200": 71561.45174999996,
-    "sma30": 67487.24966666667,
-    "structure_4h": "DOWNTREND (LH/LL)",
+    "vwap_30d": 65611.82792002866,
+    "sweeps": "support sweep 58,444-59,270",
+    "sma200": 71464.36729999995,
+    "sma30": 66865.327,
+    "structure_4h": "DOWNTREND (EMA50 falling, pivots expanding)",
     "bos_4h": {
       "bos_down": false,
-      "bos_up": true
+      "bos_up": false
     },
     "adx": {
-      "1d": 49.620537416741186,
-      "4h": 17.5551601302634
+      "1d": 48.900821886587345,
+      "4h": 14.591197026567514
     },
     "rsi14": {
-      "1d": 29.42637881375053,
-      "4h": 59.376220054982575
+      "1d": 29.53135609935596,
+      "4h": 49.71755754994358
     },
     "cvd_30d": {
-      "spot_btc": -4944.178770000004,
-      "futures_btc": -42958.443100000026
+      "spot_btc": -2423.185650000002,
+      "futures_btc": -39879.85230000002
     },
     "realised_vol_30d": {
-      "pct": 45.84610194735344,
-      "percentile_1y": 74.5
+      "pct": 45.50469900167303,
+      "percentile_1y": 74.0
     },
     "implied_dvol": {
-      "pct": 48.32,
-      "percentile_240d": 93.8
+      "pct": 47.57,
+      "percentile_240d": 92.5
     },
-    "variance_premium": 2.473898052646561
+    "variance_premium": 2.0653009983269683
   }
 }
